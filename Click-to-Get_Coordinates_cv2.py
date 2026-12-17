@@ -2,7 +2,7 @@ import ctypes
 import cv2
 
 # Replace with your video path or 0 for webcam
-video_path = "Donut.mp4"
+video_path = "video dataset.mp4"
 
 # Window name for the coordinate selection
 WINDOW = "Select Region Points"
