@@ -3,7 +3,7 @@ import numpy as np                      # import numpy for mask polygons
 from ultralytics import solutions       # import solutions from ultralytics for object counting
 
 # Read the video file and get the first frame
-cap = cv2.VideoCapture("Donut.mp4")
+cap = cv2.VideoCapture("video dataset.mp4")
 
 #  Check if the video file was opened successfully
 assert cap.isOpened(), "Error reading video file"
@@ -26,7 +26,7 @@ video_writer = cv2.VideoWriter("object_counting_output.avi",
 counter = solutions.ObjectCounter(
     show=False,                     # display is handled below
     region=region_points,           # pass region points
-    model="donut-seg-model.pt",     # specify the YOLO model to use
+    model="yolo26n.pt",             # specify the YOLO model to use
     show_in=True,                   # Display in counts
     line_width=3                    # Adjust the line width for bounding boxes and text display
 )
