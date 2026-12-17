@@ -15,7 +15,7 @@ A Python demonstration that uses an Ultralytics YOLO segmentation model to detec
 
 - `Object_Counting_using_Ultralytics_YOLO.py` - processes the sample video and saves the counted output.
 - `Click-to-Get_Coordinates_cv2.py` - opens a video frame and lets you select counting-region points.
-- `yolo26n.pt` - YOLO26 segmentation checkpoint.
+- `donut-seg-model.pt` - YOLO26 segmentation checkpoint.
 - `best_saved_model/` - exported model files, including TensorFlow SavedModel data and TFLite variants.
 - `video dataset.mp4` - sample donut video.
 
@@ -49,7 +49,7 @@ Left-click to add points. Use `u` to undo, `r` to reset, and `q` or `Esc` to fin
 python Object_Counting_using_Ultralytics_YOLO.py
 ```
 
-The scripts use `video dataset.mp4` and `yolo26n.pt` by default. The processed video is written to `object_counting_output.avi`. Press `q` in the video window to stop the counter early.
+The scripts use `video dataset.mp4` and `donut-seg-model.pt` by default. The processed video is written to `object_counting_output.avi`. Press `q` in the video window to stop the counter early.
 
 ## Custom Videos or Models
 
